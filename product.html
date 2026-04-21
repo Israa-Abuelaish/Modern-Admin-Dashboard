@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products page</title>
+
+    <link rel="stylesheet" href="Style css/index style.css">
+    <link rel="stylesheet" href="Style css/product.css">
+
+    <!-- font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/js/all.min.js">
+
+</head>
+
+<body>
+    <div class="menu">
+        <ul>
+            <li class="profile">
+                <div class="img-box">
+                    <img src="picture/profile.png" alt="profile">
+                </div>
+                <h2>mary</h2>
+            </li>
+
+            <li>
+                <a href="index.html">
+                    <i class="fas fa-home "></i>
+                    <p>Dashboard</p>
+                </a>
+            </li>
+
+            <li>
+                <a href="user.html">
+                    <i class="fas fa-user-group"></i>
+                    <p>Users</p>
+                </a>
+            </li>
+
+
+            <li>
+                <a href="product.html" class="active">
+                    <i class="fas fa-table"></i>
+                    <p>Products</p>
+                </a>
+            </li>
+
+
+
+            <li class="log-out">
+                <a href="#">
+                    <i class="fas fa-sign-out"></i>
+                    <p>Log Out</p>
+                </a>
+            </li>
+        </ul>
+
+
+    </div>
+
+
+    <div class="main-content">
+
+        <div class="header">
+            <div class="title">
+                <p>Products</p>
+            </div>
+
+            <header class="top-bar">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="searchInput" placeholder="Search ..." oninput="filterProducts()">
+                </div>
+
+                <button class="add-main-btn" onclick="openModal()"> Add New Product</button>
+            </header>
+
+            <div id="productModal" class="modal">
+                <div class="modal-content">
+                    <span class="close-btn" onclick="closeModal()">&times;</span>
+                    <h3>Add New Product</h3>
+                    <form id="productForm">
+                        <input type="text" id="pName" placeholder="Product Name" required>
+                        <input type="number" id="pPrice" placeholder="Price ($)" required>
+                        <input type="text" id="pImage" placeholder="Product Image">
+                        <select id="pStatus">
+                            <option value="available">Available</option>
+                            <option value="out">Not available</option>
+                        </select>
+                        <button type="submit" class="save-btn">Save</button>
+                    </form>
+                </div>
+            </div>
+
+        </div>
+
+
+
+
+        <main class="products-grid" id="productsGrid">
+            <div class="grid-container">
+                <div class="grid">
+                    <img src="picture/bedroom.jpg" alt="Bedroom">
+                    <div class="contain">
+                        <h3>Modern Bedroom Set</h3>
+                        <p class="price">1500$</p>
+                        <span class="status-tag available">Available</span>
+                    </div>
+                </div>
+                <div class="grid">
+                    <img src="picture/living-room.jpg" alt="Living Room">
+                    <div class="contain">
+                        <h3>Living Room</h3>
+                        <p class="price">1500$</p>
+                        <span class="status-tag available">Available</span>
+                    </div>
+                </div>
+                <div class="grid">
+                    <img src="picture/kitchen.jpg" alt="Kitchen">
+                    <div class="contain">
+                        <h3>Kitchen</h3>
+                        <p class="price">1200$</p>
+                        <span class="status-tag available">Available</span>
+                    </div>
+                </div>
+                <div class="grid">
+                    <img src="picture/chair.jpg" alt="Chair">
+                    <div class="contain">
+                        <h3>Chair</h3>
+                        <p class="price">400$</p>
+                        <span class="status-tag available">Available</span>
+                    </div>
+                </div>
+                <div class="grid">
+                    <img src="picture/desktop.jpg" alt="Desktop">
+                    <div class="contain">
+                        <h3>Desktop</h3>
+                        <p class="price">500$</p>
+                        <span class="status-tag available">Available</span>
+                    </div>
+                </div>
+                <div class="grid">
+                    <img src="picture/table.jpg" alt="Table">
+                    <div class="contain">
+                        <h3>Table</h3>
+                        <p class="price">600$</p>
+                        <span class="status-tag not-available">Not Available</span>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+
+    </div>
+
+
+
+
+
+
+
+
+    <script src="script/script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <link rel="stylesheet" href="Style css/index style.css">
+
+    <!-- font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/js/all.min.js">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <title>Dashboard</title>
+</head>
+
+<body>
+
+    <div class="menu">
+        <ul>
+            <li class="profile">
+                <div class="img-box">
+                    <img src="picture/profile.png" alt="profile">
+                </div>
+                <h2>mary</h2>
+            </li>
+
+            <li>
+                <a href="index.html" class="active">
+                    <i class="fas fa-home"></i>
+                    <p>Dashboard</p>
+                </a>
+            </li>
+
+            <li>
+                <a href="user.html">
+                    <i class="fas fa-user-group"></i>
+                    <p>Users</p>
+                </a>
+            </li>
+
+
+            <li>
+                <a href="product.html">
+                    <i class="fas fa-table"></i>
+                    <p>Products</p>
+                </a>
+            </li>
+
+
+
+            <li class="log-out">
+                <a href="#">
+                    <i class="fas fa-sign-out"></i>
+                    <p>Log Out</p>
+                </a>
+            </li>
+        </ul>
+
+
+    </div>
+
+
+
+    <div class="content">
+        <div class="title-info">
+            <p>Dashboard</p>
+            <i class="fas fa-chart-bar"></i>
+        </div>
+
+        <div class="data-info">
+            <div class="box">
+                <i class="fas fa-user user"></i>
+                <div class="data">
+                    <p>Users</p>
+                    <span>100</span>
+                </div>
+            </div>
+
+            <div class="box">
+                <i class="fas fa-pen request"></i>
+                <div class="data">
+                    <p>Requests</p>
+                    <span>250</span>
+                </div>
+            </div>
+
+            <div class="box">
+                <i class="fas fa-table product"></i>
+                <div class="data">
+                    <p>Products</p>
+                    <span>42</span>
+                </div>
+            </div>
+
+
+            <div class="box">
+                <i class="fas fa-dollar revenue"></i>
+                <div class="data">
+                    <p>Revenue</p>
+                    <span>3500$</span>
+                </div>
+            </div>
+
+        </div>
+
+
+
+        <section class="charts-grid">
+            <div class="chart-card card large-chart">
+                <div class="section-head">
+                    <div>
+                        <p class="section-label">Analytics</p>
+                        <h3>Monthly Product Sales</h3>
+                    </div>
+                    <button class="mini-btn">2026</button>
+                </div>
+                <canvas id="salesChart"></canvas>
+            </div>
+
+            <div class="chart-card card small-chart">
+                <div class="section-head">
+                    <div>
+                        <p class="section-label">Distribution</p>
+                        <h3>Product Categories</h3>
+                    </div>
+                </div>
+
+                <div class="donut-wrap">
+                    <canvas id="categoryChart"></canvas>
+
+                    <div class="category-list">
+                        <div class="category-item">
+                            <span class="dot bedroom"></span>
+                            <p>Bedroom</p>
+                            <strong>42%</strong>
+                        </div>
+
+                        <div class="category-item">
+                            <span class="dot kitchen"></span>
+                            <p>Kitchen</p>
+                            <strong>28%</strong>
+                        </div>
+
+                        <div class="category-item">
+                            <span class="dot living-room"></span>
+                            <p>Living Room</p>
+                            <strong>18%</strong>
+                        </div>
+
+                        <div class="category-item">
+                            <span class="dot so-de"></span>
+                            <p>Sofa & Desktop</p>
+                            <strong>12%</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+
+
+
+
+        <div class="title-info">
+            <p>Products</p>
+            <i class="fas fa-table"></i>
+        </div>
+
+
+        <table>
+            <thead>
+                <tr>
+                    <th>products</th>
+                    <th>price</th>
+                    <th>count</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Bedroom</td>
+                    <td><span class="price">1500$</span></td>
+                    <td><span class="count">65</span></td>
+                </tr>
+
+                <tr>
+                    <td>Kitchen</td>
+                    <td><span class="price">1200$</span></td>
+                    <td><span class="count">65</span></td>
+                </tr>
+
+                <tr>
+                    <td>Living Room</td>
+                    <td><span class="price">1300$</span></td>
+                    <td><span class="count">65</span></td>
+                </tr>
+
+                <tr>
+                    <td>Sofa</td>
+                    <td><span class="price">550$</span></td>
+                    <td><span class="count">65</span></td>
+                </tr>
+
+                <tr>
+                    <td>Desktop</td>
+                    <td><span class="price">500$</span></td>
+                    <td><span class="count">65</span></td>
+                </tr>
+
+            </tbody>
+        </table>
+
+
+    </div>
+
+
+    <script src="script/script.js"></script>
+</body>
+
+</html>

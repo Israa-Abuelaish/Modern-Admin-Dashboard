@@ -1,0 +1,397 @@
+:root {
+    --primafry-color: #6F4E37;
+    --secondary-color: #EAE0D5;
+    --text-color: #2D2D2D;
+    --icon-color: #D4AF37;
+    --background-color: #F9FAFB;
+    --head-color: #F3EFE0;
+    --box-shadow: 1rem 5rem 4rem var(--clr-light);
+    --border-color: #E5E7EB;
+    --text-cart-color: #111827;
+
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+body {
+    background: var(--background-color);
+    font-family: 'Arial', sans-serif;
+    display: flex;
+}
+
+.img-box {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid white;
+    flex-shrink: 0;
+}
+
+.img-box img {
+    width: 100%;
+
+}
+
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+
+}
+
+.profile h2 {
+    font-size: 20px;
+    text-transform: capitalize;
+}
+
+
+.menu {
+    background: var(--primafry-color);
+    width: 60px;
+    height: 100vh;
+    padding: 20px;
+    overflow: hidden;
+    color: white;
+    transition: .5s;
+}
+
+.menu:hover {
+    width: 260px;
+}
+
+ul {
+    list-style: none;
+    position: relative;
+    height: 95%;
+
+}
+
+ul li a {
+    display: block;
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    transition: .5s;
+}
+
+ul li a:hover,
+.active,
+.data-info .box:hover,
+td:hover {
+    background-color: var(--secondary-color);
+    color: var(--text-cart-color);
+}
+
+.log-out {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
+
+.log-out a {
+    background: var(--icon-color);
+}
+
+ul li a i {
+    font-size: 30px;
+}
+
+
+
+.content {
+    width: 100%;
+    margin: 10px;
+}
+
+.title-info {
+    background-color: var(--head-color);
+    color: var(--text-color);
+    font-weight: 600;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 8px;
+    margin: 10px 0;
+}
+
+
+
+.data-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.data-info .box {
+    height: 150px;
+    background-color: white;
+    flex-basis: 150px;
+    flex-grow: 1;
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    box-shadow: var(--box-shadow);
+    transition: all .5s ease;
+}
+
+.data-info .box:hover {
+    transform: translateY(-8px);
+}
+
+
+.data-info .box .revenue {
+    color: var(--icon-color);
+    border-radius: 50%;
+    border: 1px solid var(--icon-color);
+    padding: 10px;
+    background: #f5e9c1;
+}
+
+.data-info .box .product {
+    color: var(--primafry-color);
+    border-radius: 50%;
+    border: 1px solid var(--primafry-color);
+    padding: 10px;
+    background: #6f4e3753;
+}
+
+.data-info .box .request {
+    color: green;
+    border-radius: 50%;
+    border: 1px solid green;
+    padding: 10px;
+    background: rgba(0, 128, 0, 0.176);
+}
+
+.data-info .box .user {
+    color: blue;
+    border-radius: 50%;
+    border: 1px solid blue;
+    padding: 10px;
+    background: rgba(113, 113, 188, 0.432);
+}
+
+.data-info .box i {
+    font-size: 40px;
+
+}
+
+.data-info .box .data {
+    text-align: center;
+}
+
+.data-info .box .data span {
+    font-size: 30px;
+}
+
+
+
+
+
+table {
+    width: 100%;
+    text-align: center;
+    border-spacing: 8px;
+
+}
+
+td,
+th {
+    background-color: white;
+    height: 40px;
+    border-radius: 8px;
+}
+
+th {
+    background-color: var(--head-color);
+}
+
+.price,
+.count {
+    padding: 6px;
+    border-radius: 6px;
+}
+
+.price {
+    background-color: green;
+    color: white;
+}
+
+.count {
+    background-color: gold;
+    color: black;
+}
+
+
+
+
+
+
+
+
+.charts-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 18px;
+    margin-bottom: 22px;
+}
+
+.charts-grid .mini-btn {
+    background: #EAE0D5;
+    color: #6F4E37;
+    border: none;
+    border-radius: 8px;
+    padding: 10px;
+    font-weight: 600;
+}
+
+
+.chart-card {
+    padding: 30px;
+}
+
+.section-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 18px;
+    gap: 16px;
+}
+
+.section-label {
+    color: var(--text-cart-color);
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+.section-head h3 {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.large-chart canvas {
+    width: 100% !important;
+    height: 300px !important;
+}
+
+.donut-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 22px;
+}
+
+.small-chart canvas {
+    max-width: 250px !important;
+    max-height: 250px !important;
+}
+
+.category-list {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.category-item {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 10px;
+    color: var(--text-color);
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.dot.bedroom {
+    background: var(--icon-color);
+}
+
+.dot.kitchen {
+    background: #6F4E37;
+}
+
+.dot.living-room {
+    background: #f5e9c1;
+}
+
+.dot.so-de {
+    background: #deb887;
+}
+
+.category-item p {
+    color: var(--text-cart-color);
+}
+
+
+@media (max-width: 1024px) {
+
+    .charts-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .large-chart canvas {
+        height: 250px !important;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .chart-card {
+        padding: 20px;
+    }
+
+    .section-head h3 {
+        font-size: 18px;
+    }
+
+    .donut-wrap {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .small-chart canvas {
+        max-width: 200px !important;
+        max-height: 200px !important;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .section-head {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .category-list {
+        gap: 10px;
+    }
+
+    .category-item {
+        font-size: 14px;
+    }
+}
+
+canvas {
+    max-width: 100%;
+}

@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Users Page</title>
+    <link rel="stylesheet" href="Style css/index style.css">
+    <link rel="stylesheet" href="Style css/product.css">
+    <link rel="stylesheet" href="Style css/user.css">
+
+    <!-- font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/js/all.min.js">
+
+
+</head>
+
+<body>
+
+    <body>
+        <div class="menu">
+            <ul>
+                <li class="profile">
+                    <div class="img-box">
+                        <img src="picture/profile.png" alt="profile">
+                    </div>
+                    <h2>mary</h2>
+                </li>
+
+                <li>
+                    <a href="index.html">
+                        <i class="fas fa-home "></i>
+                        <p>Dashboard</p>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="user.html" class="active">
+                        <i class="fas fa-user-group"></i>
+                        <p>Users</p>
+                    </a>
+                </li>
+
+
+                <li>
+                    <a href="product.html">
+                        <i class="fas fa-table"></i>
+                        <p>Products</p>
+                    </a>
+                </li>
+
+
+
+                <li class="log-out">
+                    <a href="#">
+                        <i class="fas fa-sign-out"></i>
+                        <p>Log Out</p>
+                    </a>
+                </li>
+            </ul>
+
+        </div>
+
+
+
+        <div class="container">
+
+
+            <div class="title">
+                <span class="page-label">Team Management</span>
+                <p>Users</p>
+            </div>
+
+            <div class="ma-user">
+                <h2>Manage Your Users</h2>
+                <p>
+                    View your admins, managers, and customers with a clean and graceful user management experience.
+                </p>
+
+            </div>
+
+            <div class="top-bar">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="searchInput" placeholder="Search ..." oninput="filterProducts()">
+                </div>
+                <button class="add-main-btn" onclick="openModal()"> <i class="fa-solid fa-user-plus"></i> Add
+                    User</button>
+            </div>
+
+
+            <div id="productModal" class="modal">
+                <div class="modal-content">
+                    <span class="close-btn" onclick="closeModal()">&times;</span>
+                    <h3>Add New User</h3>
+                    <form id="productForm">
+                        <input type="text" id="pName" placeholder="User Name" required>
+                        <select id="pStatus">
+                            <option value="available">Manager</option>
+                            <option value="out">Customer</option>
+                            <option value="out">User</option>
+                        </select>
+                        <select id="pStatus">
+                            <option value="available">Active</option>
+                            <option value="out">Inactive</option>
+                        </select>
+                        <button type="submit" class="save-btn">Save</button>
+                    </form>
+                </div>
+            </div>
+
+
+
+
+
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Role</th>
+                        <th>Status</th>
+                        <th></th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td><img src="picture/profile.png" alt="">Mary <br>
+                            <span class="email">mary@gmail.com</span>
+                        </td>
+                        <td><span class="role">Manager</span></td>
+                        <td><span class="status actives">Active</span></td>
+                        <td><Span>...</Span>
+                            <select class="status-select" onchange="changeUserStatus(this)">
+                                <option value="actives">Active</option>
+                                <option value="inactive" selected>Inactive</option>
+                            </select>
+                        </td>
+
+                    </tr>
+
+
+                    <tr>
+                        <td><img src="picture/malak.jpg" alt="">Malak <br>
+                            <span class="email">malak@gmail.com</span>
+                        </td>
+                        <td><span class="role">User</span></td>
+                        <td><span class="status actives">Active</span></td>
+                        <td><Span>...</Span>
+                            <select class="status-select" onchange="changeUserStatus(this)">
+                                <option value="actives">Active</option>
+                                <option value="inactive" selected>Inactive</option>
+                            </select>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td><img src="picture/ahmad.jpg" alt="">Ahmad <br>
+                            <span class="email">ahmad@gmail.com</span>
+                        </td>
+                        <td><span class="role">User</span></td>
+                        <td><span class="status inactive">Inactive</span></td>
+                        <td><Span>...</Span>
+                            <select class="status-select" onchange="changeUserStatus(this)">
+                                <option value="actives">Active</option>
+                                <option value="inactive" selected>Inactive</option>
+                            </select>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td><img src="picture/ola.jpg" alt="">Ola <br>
+                            <span class="email">ola@gmail.com</span>
+                        </td>
+                        <td><span class="role">Customer</span></td>
+                        <td><span class="status actives">Active</span></td>
+                        <td><Span>...</Span>
+                            <select class="status-select" onchange="changeUserStatus(this)">
+                                <option value="actives">Active</option>
+                                <option value="inactive" selected>Inactive</option>
+                            </select>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td><img src="picture/sara.jpg" alt="">Sara <br>
+                            <span class="email">sara@gmail.com</span>
+                        </td>
+                        <td><span class="role">User</span></td>
+                        <td><span class="status actives">Active</span></td>
+                        <td><Span>...</Span>
+                            <select class="status-select" onchange="changeUserStatus(this)">
+                                <option value="actives">Active</option>
+                                <option value="inactive" selected>Inactive</option>
+                            </select>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td><img src="picture/dima.jpg" alt="">Dima <br>
+                            <span class="email">dima@gmail.com</span>
+                        </td>
+                        <td><span class="role">User</span></td>
+                        <td><span class="status actives">Active</span></td>
+                        <td><Span>...</Span>
+                            <select class="status-select" onchange="changeUserStatus(this)">
+                                <option value="actives">Active</option>
+                                <option value="inactive" selected>Inactive</option>
+                            </select>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td><img src="picture/lara.jpg" alt="">Lara <br>
+                            <span class="email">lara@gmail.com</span>
+                        </td>
+                        <td><span class="role">Customer</span></td>
+                        <td><span class="status inactive">Inactive</span></td>
+                        <td><Span>...</Span> <select class="status-select" onchange="changeUserStatus(this)">
+                                <option value="actives">Active</option>
+                                <option value="inactive" selected>Inactive</option>
+                            </select>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td><img src="picture/ali.jpg" alt="">Ali <br>
+                            <span class="email">ali@gmail.com</span>
+                        </td>
+                        <td><span class="role">User</span></td>
+                        <td><span class="status actives">Active</span></td>
+                        <td><Span>...</Span>
+                            <select id="pStatus">
+                                <option value="available">Manager</option>
+                                <option value="out">Customer</option>
+                                <option value="out">User</option>
+                            </select>
+                        </td>
+                    </tr>
+
+
+
+                </tbody>
+            </table>
+
+
+
+        </div>
+
+
+        <script src="script/script.js"></script>
+
+    </body>
+
+</html>
